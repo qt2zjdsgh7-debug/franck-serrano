@@ -150,3 +150,11 @@ Un artiste s'ajoute ou se retire sur une ligne de Franck ; chaque ajout déclenc
 - **HENI** : l'article `heni.com/news/article/christie-s-20th-century-evening-sale-in-new-york-<AAAA-MM-JJ>` est lisible le jour de la vente et donne total, taux de vente, garanties, invendus.
 - **Phillips** : toujours 403 aux robots et hors de l'outil de lecture (hôte non autorisé).
 
+## Compléments d'accès (scan S48)
+
+- **Sotheby's : résultats masqués.** Les pages de vente et de lots passent à `state: Closed` après la vente mais le résultat reste `ResultHidden` : les résultats par lot viennent de la presse (The Art Newspaper, Il Sole 24 Ore, Artprice, usaartnews) et les totaux de HENI. L'article HENI de Sotheby's paraît le lendemain, avec la date du jour de publication dans l'URL (par exemple `sotheby-s-modern-evening-auction-in-new-york-2026-11-19`).
+- **Avis de garantie de Sotheby's** : le texte « Sotheby's has a financial interest in the sale of this lot… » apparaît dans la notice des lots dits premium ; il ne se lit pas lot par lot comme une garantie confirmée.
+- **Christie's : lot absent du catalogue final** = retrait (comparer les numéros de lot de l'API avec ceux de la semaine précédente).
+- **Calendrier Sotheby's et Christie's** : les pages de calendrier sont rendues côté navigateur ; passer par la recherche web et les pages de ventes `sothebys.com/en/buy/auction/<année>/<slug>`.
+- **Dossier de travail** : il peut être vidé entre deux sessions ; garder les scripts de lecture dans le dépôt si besoin.
+
