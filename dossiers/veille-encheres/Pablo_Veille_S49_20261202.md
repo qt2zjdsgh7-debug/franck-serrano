@@ -24,7 +24,7 @@ Watchlist : Monet, Pissarro, Picabia, Léger, Hélion, Szafran, Cézanne, Cormon
 
 Le marteau est déduit seulement pour les quatre lots où le barème de 28 % donne un montant rond ; pour les lots 4 et 13, le barème de Sotheby's Paris à ce niveau n'a pas été retrouvé. Ma lecture d'hier soir, fondée sur la seule dépêche EFE, laissait penser que tous les Picabia dépassaient leur estimation : c'est faux pour *La veuve joyeuse*.
 
-**Pas d'autre résultat de lot suivi** cette semaine dans les catalogues lus. Toujours sans résultat connu : Pékin du 9 novembre (Sanyu 198 et 209, Chu 205 et 206), Picabia *Les âges de la femme* (Sotheby's Paris, 23 octobre, lot 118), Monet 2 et 5 de Schlumberger, Tajan Paris du 24 novembre (non relu).
+**Pas d'autre résultat de lot suivi** cette semaine dans les catalogues lus. **Résultats antérieurs enfin lus dans l'index de Sotheby's (A)** : Picabia 118 *Les âges de la femme* (23 oct.) 460 800 € frais inclus pour 400-600 000 €, 10 % sous la basse au marteau (360 000 €, déduit) ; Monet 2 de Schlumberger *La Seine à Vernon, l'arbre* 4 253 000 € pour 1,2-1,8 M€ (environ 95 % au-dessus de la haute) ; Monet 5 *La maison à travers les roses* 2 545 000 € pour 2-3 M€ ; Monet *Sur la falaise près de Dieppe* (Modernités, lot 215) confirmé invendu. Toujours sans résultat connu : Pékin du 9 novembre (Sanyu 198 et 209, Chu 205 et 206), Picabia *Les âges de la femme* (Sotheby's Paris, 23 octobre, lot 118), Monet 2 et 5 de Schlumberger, Tajan Paris du 24 novembre (non relu).
 
 ## 2 bis. Complément : résultats de Sotheby's New York des 18 et 19 novembre (prix masqués sur le site, lus dans l'index de sothebys.com via Firecrawl, niveau A, frais inclus)
 
@@ -36,23 +36,23 @@ Les 16 lots que la veille hebdomadaire ne pouvait pas lire sont désormais connu
 | Legendary 4 | Monet, *Jardin des Tuileries*, 1876 | 15-20 M$ | 20,23 M$ | 17 M$ | Dans la fourchette |
 | Legendary 9 | Cézanne, *Arlequin* | environ 120 M$ | 111 M$ | 96 à 99 M$ | Sous l'estimation |
 | Legendary 12 | Pissarro, *Montfoucault, effet de neige*, 1875 | 0,7-0,9 M$ | 2,05 M$ | 1,6 M$ | +78 % sur la haute |
-| Évening 127 | Monet, *La Barque bleue* | 20-30 M$ | 25,98 M$ | 22 M$ | Dans la fourchette |
-| Évening 126 | Monet, *Chrysanthèmes*, 1897 | 6-8 M$ | 10,8 M$ | 8,8 M$ | +10 % sur la haute |
-| Évening 139 | Monet, *Effet du soir sur la Seine*, 1881 | 3-5 M$ | 4,33 M$ | 3,45 M$ | Dans la fourchette |
-| Évening 134 | Picasso, *Femme nue et homme au fanion*, 1969 | 15-20 M$ | 18,5 M$ | 15,5 M$ | Dans la fourchette, au bas |
-| Évening 104 | Picasso, *Couple* | 10-15 M$ | 12,18 M$ | 10 M$ | À la basse estimation |
-| Évening 146 | Picasso, *Mousquetaire à la pipe*, 1967 | 8-12 M$ | 8,9 M$ | 7,2 M$ | 10 % sous la basse ; 8,48 M$ frais inclus en mai 2022 chez Sotheby's |
-| Évening 144 ; 110 | Picasso, *Le Peintre et son modèle* (1964) ; *Deux femmes nues* (pastel) | 2,5-3,5 M$ ; 1,5-2,5 M$ | 3,17 M$ ; 1,92 M$ | 2,5 M$ ; 1,5 M$ | À la basse estimation tous deux |
-| Évening 101 ; 103 | Picasso, *Nu* (1972) ; *Tête de fou* (1905) | 2,5-3,5 M$ ; 1,2-1,8 M$ | 4,02 M$ ; 1,79 M$ | 3,2 M$ ; 1,4 M$ | Dans la fourchette |
-| Évening 113 | Pissarro, *Hameau aux environs de Pontoise*, 1872 | 2,5-3,5 M$ | 2,8 M$ | 2,2 M$ | 12 % sous la basse |
-| Évening 131 | Pissarro, *Paysage à Osny* (Armand Hammer) | 2-3 M$ | 1,23 M$ | environ 0,96 M$ | environ 52 % sous la basse |
-| Évening 123 | **Cézanne, *Pichet et fruits sur une table*** | 20-30 M$ | 16,73 M$ | environ 14 M$ | environ 30 % sous la basse |
-| Évening 119 | Cézanne, *L'Oncle Dominique* | 3-5 M$ | aucun prix dans l'index | | Retiré en cours de vente (déduit) |
+| Evening 127 | Monet, *La Barque bleue* | 20-30 M$ | 25,98 M$ | 22 M$ | Dans la fourchette |
+| Evening 126 | Monet, *Chrysanthèmes*, 1897 | 6-8 M$ | 10,8 M$ | 8,8 M$ | +10 % sur la haute |
+| Evening 139 | Monet, *Effet du soir sur la Seine*, 1881 | 3-5 M$ | 4,33 M$ | 3,45 M$ | Dans la fourchette |
+| Evening 134 | Picasso, *Femme nue et homme au fanion*, 1969 | 15-20 M$ | 18,5 M$ | 15,5 M$ | Dans la fourchette, au bas |
+| Evening 104 | Picasso, *Couple* | 10-15 M$ | 12,18 M$ | 10 M$ | À la basse estimation |
+| Evening 146 | Picasso, *Mousquetaire à la pipe*, 1967 | 8-12 M$ | 8,9 M$ | 7,2 M$ | 10 % sous la basse ; 8,48 M$ frais inclus en mai 2022 chez Sotheby's |
+| Evening 144 ; 110 | Picasso, *Le Peintre et son modèle* (1964) ; *Deux femmes nues* (pastel) | 2,5-3,5 M$ ; 1,5-2,5 M$ | 3,17 M$ ; 1,92 M$ | 2,5 M$ ; 1,5 M$ | À la basse estimation tous deux |
+| Evening 101 ; 103 | Picasso, *Nu* (1972) ; *Tête de fou* (1905) | 2,5-3,5 M$ ; 1,2-1,8 M$ | 4,02 M$ ; 1,79 M$ | 3,2 M$ ; 1,4 M$ | Dans la fourchette |
+| Evening 113 | Pissarro, *Hameau aux environs de Pontoise*, 1872 | 2,5-3,5 M$ | 2,8 M$ | 2,2 M$ | 12 % sous la basse |
+| Evening 131 | Pissarro, *Paysage à Osny* (Armand Hammer) | 2-3 M$ | 1,23 M$ | environ 0,96 M$ | environ 52 % sous la basse |
+| Evening 123 | **Cézanne, *Pichet et fruits sur une table*** | 20-30 M$ | 16,73 M$ | environ 14 M$ | environ 30 % sous la basse |
+| Evening 119 | Cézanne, *L'Oncle Dominique* | 3-5 M$ | aucun prix dans l'index | | Retiré en cours de vente (déduit) |
 | Day 236 ; 235 | Monet, *Paysage à Villez* ; Pissarro, *Clocher de Bazincourt* | 1-1,5 M$ ; 250-350 000 $ | 1,22 M$ ; 281 600 $ | 0,95 M$ ; 220 000 $ | 5 % et 12 % sous la basse |
 | Day 437 ; 451 | Léger, *Baigneuse au tronc d'arbre* ; Picasso, *Tête* | 0,7-1 M$ ; 1-1,5 M$ | 832 000 $ ; 2,05 M$ | 650 000 $ ; 1,6 M$ | 7 % sous la basse ; 7 % au-dessus de la haute |
 | Day 444 | Picasso, *Grand vase carré hibou* | 0,5-0,7 M$ | non vendu | | Invendu |
 
-**Bilan des 22 lots chiffrés** : 3 au-dessus de la haute estimation, 9 dans la fourchette (dont 5 au plus bas), **9 sous la basse estimation** (dont les Cézanne *Arlequin* et *Pichet*, le Pissarro de 30-40 M$ et le Picasso *Mousquetaire*), 1 invendu. Avec les deux Cézanne de Christie's du 17 novembre (4 % et 20 % sous la basse), **tous les Cézanne à l'huile de la semaine sont vendus sous leur estimation basse**, et le troisième de Sotheby's a été retiré.
+**Bilan des 22 lots chiffrés** : 3 au-dessus de la haute estimation, 9 dans la fourchette (dont 4 au bas de la fourchette), **9 sous la basse estimation** (dont les Cézanne *Arlequin* et *Pichet*, le Pissarro de 30-40 M$ et le Picasso *Mousquetaire*), 1 invendu. Avec les deux Cézanne de Christie's du 17 novembre (4 % et 20 % sous la basse), **tous les Cézanne à l'huile de la semaine sont vendus sous leur estimation basse**, et le troisième de Sotheby's a été retiré.
 
 ## 3. Catalogues à venir (2-30 décembre)
 
@@ -100,5 +100,5 @@ Aucun lot de Hélion, Léger, Monet, Pissarro, Cézanne, Cormon, Zao Wou-Ki ou S
 - Présence du Szafran 443 le 3 décembre ; garanties ; lots 49 à 162 non lisibles.
 - Collection Beaud d'Artcurial (1er déc.) : contenu et résultats ; Tajan du 24 novembre ; Christie's, Phillips, Millon, Piasa, Bonhams et Asie de décembre : calendriers non établis.
 - Pékin du 9 novembre ; règlement des lots de Chine continentale ; barèmes de Sotheby's, de Phillips et de Christie's Shanghai.
-- Prix de 2008 (Picasso 326) et de 2021 (Chu 343) : à relire dans l'index de Sotheby's (Chu 343) ; prix de *Les âges de la femme* (Picabia 118) et des Monet 2 et 5 de Schlumberger : à relire dans l'index.
+- Prix de 2008 (Picasso 326, Christie's New York : hors de l'index de Sotheby's) ; règlement des lots de Chine continentale.
 - Cormon : aucun lot repéré ; une recherche par nom dans chaque maison reste à faire.
