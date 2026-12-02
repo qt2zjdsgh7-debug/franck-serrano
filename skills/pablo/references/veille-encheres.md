@@ -164,3 +164,10 @@ Un artiste s'ajoute ou se retire sur une ligne de Franck ; chaque ajout déclenc
 - **Artcurial** : `artcurial.com/en/news` liste les ventes à venir (dates, collections) et les résultats globaux ; les pages de calendrier ne se lisent pas.
 - **Catalogue de Sotheby's** : le nombre de lots (`totalLotCount`) change avant la vente ; comparer avec le décompte de la semaine précédente pour repérer des retraits, et revérifier les lots absents de la sélection visible de 48.
 
+## Résultats masqués de Sotheby's : index Alexandria/Firecrawl (depuis le 2 décembre 2026)
+
+- **Fournisseur** `sothebys-com`, capacité `auctions/search` (via `alexandria_library_read`) : `{"query":"<artiste titre>","type":"Lot","available":false,"location":"Paris|New York","hits_per_page":3}`. Chaque lot renvoyé porte `sale_price` (**frais inclus**, devise de la vente), `estimate` (hors frais), `sold_status` (SOLD ou UNSOLD) et `lot_number`. `hammer_price` est toujours vide : le marteau se déduit du barème.
+- **Barème de Sotheby's New York** : même barème que Christie's, 28 % jusqu'à 2 M$, 22 % de 2 à 8 M$, 15 % au-delà ; il redonne un marteau rond sur 13 lots du 18-19 novembre 2026. À Paris, 28 % redonne un marteau rond jusqu'à 1 M€ au moins ; au-delà, barème non retrouvé. Au-dessus de 20 M$, la presse et le barème peuvent diverger de quelques centaines de milliers de dollars.
+- **Coût** : environ 5 crédits par recherche. Une requête par lot suivi, en nommant l'artiste et le titre, évite d'avoir des ventes plus anciennes ; la recherche par numéro de vente (`N12363`) renvoie des ventes sans rapport. Un lot sans prix dans l'index et sans autre trace est probablement retiré.
+- **Autre usage** : `auctions/auction_lots` liste les lots d'une vente avec leur état ; le résultat y reste masqué (`result_visible` faux), seule la recherche donne le prix.
+
