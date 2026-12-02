@@ -78,7 +78,7 @@ Aucun lot de Hélion, Léger, Monet, Pissarro, Cézanne, Cormon, Zao Wou-Ki ou S
 ## 6. Recommandations de la semaine
 
 1. **Picabia** (Franck). Les six lots sont vendus avant toute demande client. Décider s'il faut une note de marché Picabia 2026 (comparables : 8,3 M€, 4,6 M€, 601 600 €, 508 000 €, 704 000 $ en mai 2026 (HENI, B), catalogue raisonné et comité) pour un client ou une institution. Livrable : note de marché de deux pages, que Pablo prépare sur un oui.
-2. **Cézanne** (Franck). Tous les Cézanne à l'huile de la semaine (quatre vendus, un retiré) sont sous leur estimation basse : dire si le suivi hebdomadaire de Cézanne se poursuit, ou s'il passe en suivi mensuel comme Cormon. Livrable : décision, qui modifie la tâche planifiée.
+2. **Cézanne** : tous les Cézanne à l'huile de la semaine (quatre vendus, un retiré) sont sous leur estimation basse. **Décision de Franck le 2 décembre : le suivi de Cézanne reste hebdomadaire.** Cormon : aucun lot trouvé, suivi hebdomadaire inchangé tant que Franck ne décide pas autrement.
 3. **Chu Teh-Chun** (Franck, avant le 3 déc.). Demander à la Fondation si un certificat existe pour *Composition N° 103* et pour les lots 108 et 110 de Shanghai. Livrable : réponse écrite au dossier Chu.
 4. **Rythme de la veille** (Franck). Le calendrier est creux jusqu'à la mi-janvier : passer à une veille toutes les deux semaines du 9 décembre au 13 janvier, ou garder le rythme hebdomadaire. Livrable : décision, qui modifie la tâche planifiée.
 5. **Firecrawl** (Pablo). Clé réparée : Pablo utilisera désormais l'index des résultats de Sotheby's pour les prix masqués à chaque scan ; aucune action requise de Franck, hors décision sur le rythme (recommandation 4).
