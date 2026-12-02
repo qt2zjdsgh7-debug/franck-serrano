@@ -158,3 +158,9 @@ Un artiste s'ajoute ou se retire sur une ligne de Franck ; chaque ajout déclenc
 - **Calendrier Sotheby's et Christie's** : les pages de calendrier sont rendues côté navigateur ; passer par la recherche web et les pages de ventes `sothebys.com/en/buy/auction/<année>/<slug>`.
 - **Dossier de travail** : il peut être vidé entre deux sessions ; garder les scripts de lecture dans le dépôt si besoin.
 
+## Compléments d'accès (scan S49)
+
+- **Résultats de Sotheby's Paris** : la dépêche EFE du jour de la vente (reprise par Infobae, ABC Color) donne le total, le taux de vente et les deux lots de tête ; les prix par lot suivent dans la presse spécialisée. Les chiffres ne précisent pas si les frais sont inclus : ne pas déduire de marteau sans le barème de Sotheby's Paris.
+- **Artcurial** : `artcurial.com/en/news` liste les ventes à venir (dates, collections) et les résultats globaux ; les pages de calendrier ne se lisent pas.
+- **Catalogue de Sotheby's** : le nombre de lots (`totalLotCount`) change avant la vente ; comparer avec le décompte de la semaine précédente pour repérer des retraits, et revérifier les lots absents de la sélection visible de 48.
+
